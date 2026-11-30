@@ -1,0 +1,60 @@
+---
+layout: tool.njk
+tags: tools
+permalink: "/tools/cpc-calculator/"
+crumb: "CPC calculator"
+order: 15
+heading: "CPC calculator"
+standfirst: "Work out your average cost per click from cost and clicks, or turn it around: see how many clicks a budget buys, or what a number of clicks will cost."
+title: "CPC Calculator: Average Cost per Click | DigitalFadi"
+description: "Free CPC calculator. Enter any two of cost, clicks and cost per click to get the third, and see how many clicks a Google Ads budget can buy."
+features: ["Calculates CPC, cost or clicks from any two values", "Five currencies", "Runs in the browser, nothing uploaded"]
+solve:
+  key: "cpc"
+  k: 1
+  a: { id: "cost", label: "Cost", kind: "money", ph: "1500" }
+  b: { id: "clicks", label: "Clicks", kind: "count", ph: "600" }
+  r: { id: "cpc", label: "Average cost per click (CPC)", kind: "money", ph: "2.50" }
+  formula: "Average CPC = cost ÷ clicks."
+faqs:
+  - q: "How do you calculate cost per click?"
+    a: "Divide the total cost by the number of clicks. If you spent 1,500 and got 600 clicks, your average cost per click is 2.50. Enter any two of cost, clicks and CPC in the calculator and it works out the third."
+  - q: "How many clicks will my budget buy?"
+    a: "Divide the budget by the average cost per click. A budget of 1,500 at 2.50 per click buys about 600 clicks. Real costs per click move with competition and quality, so treat it as an estimate."
+  - q: "What is the difference between average CPC and maximum CPC?"
+    a: "Maximum CPC is the most you are willing to pay for a click. Average CPC is what you actually paid on average. In Search, you usually pay less than your maximum, roughly what is needed to keep your position."
+  - q: "How much should I pay per click?"
+    a: "Work backwards from what a customer is worth. Multiply your target cost per conversion by your conversion rate: with a target of 50 per lead and a 4% conversion rate, you can afford up to 2.00 per click on average. The metrics calculator does this for you."
+  - q: "Does this CPC calculator save my numbers?"
+    a: "Yes, in this browser only, so they are still there when you return on the same device. Nothing is uploaded or sent anywhere, including to me. The Clear button removes them."
+---
+{% include "tool-solve.njk" %}
+
+<section class="wrap narrow pt0">
+  <div class="prose">
+    <h2>How the CPC calculator works</h2>
+    <p>Cost per click is what you pay, on average, each time someone clicks your ad. The calculator uses <strong>average CPC = cost ÷ clicks</strong> and solves it in any direction:</p>
+    <ul>
+      <li><strong>Cost and clicks:</strong> your average CPC</li>
+      <li><strong>Budget and CPC:</strong> how many clicks you can buy</li>
+      <li><strong>Clicks and CPC:</strong> what a number of clicks will cost</li>
+    </ul>
+
+    <h2>A worked example</h2>
+    <p>A campaign spends 1,500 and gets 600 clicks. 1,500 ÷ 600 = an average CPC of 2.50. With a budget of 2,000 at the same CPC, expect about 800 clicks.</p>
+
+    <h2>What decides your cost per click</h2>
+    <p>In Google Ads, you do not pay a fixed price. Each click is priced by an auction, based on your bid, the quality of your ad and landing page, and the competition. A more relevant ad can pay less for a better position. <a href="/learn/how-does-google-ads-work/">How does Google Ads work?</a> explains the auction, and <a href="/learn/why-your-cost-per-click-went-up/">Why your cost per click went up</a> covers the common causes of rising costs.</p>
+
+    <h2>The CPC you can afford</h2>
+    <p>A cheap click is not a good click if it never becomes a customer. Work out the most you can pay from your target cost per lead or sale and your conversion rate. The <a href="/tools/metrics-calculator/">metrics calculator</a> does this in its "Work backwards" section, and the <a href="/tools/cpa-calculator/">CPA calculator</a> shows what your clicks cost per conversion.</p>
+
+    <h2>How to lower CPC without losing customers</h2>
+    <ul>
+      <li><strong>Improve relevance:</strong> ads and landing pages that match the search</li>
+      <li><strong>Remove wasted searches</strong> with <a href="/tools/negative-keyword-generator/">negative keywords</a></li>
+      <li><strong>Target the right area and hours,</strong> so you only pay for clicks you can serve</li>
+      <li><strong>Check competition</strong> in the <a href="/learn/google-ads-auction-insights/">auction insights report</a></li>
+    </ul>
+  </div>
+</section>

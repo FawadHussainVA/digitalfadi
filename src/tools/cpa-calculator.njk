@@ -1,0 +1,61 @@
+---
+layout: tool.njk
+tags: tools
+permalink: "/tools/cpa-calculator/"
+crumb: "CPA calculator"
+order: 16
+heading: "CPA calculator"
+standfirst: "Work out your cost per acquisition from ad cost and conversions, or turn it around: see how many leads or sales a budget buys at a target CPA."
+title: "CPA Calculator: Cost per Acquisition | DigitalFadi"
+description: "Free CPA calculator. Enter any two of cost, conversions and cost per acquisition to get the third, and plan the budget a lead or sales target needs."
+features: ["Calculates CPA, cost or conversions from any two values", "Five currencies", "Runs in the browser, nothing uploaded"]
+solve:
+  key: "cpa"
+  k: 1
+  a: { id: "cost", label: "Cost", kind: "money", ph: "2000" }
+  b: { id: "conv", label: "Conversions (leads or sales)", kind: "count", ph: "40" }
+  r: { id: "cpa", label: "Cost per acquisition (CPA)", kind: "money", ph: "50" }
+  formula: "CPA = cost ÷ conversions."
+faqs:
+  - q: "How do you calculate cost per acquisition?"
+    a: "Divide the total ad cost by the number of conversions. If you spent 2,000 and got 40 leads, your CPA is 50. Google Ads shows this as Cost / conv. Enter any two of cost, conversions and CPA in the calculator and it works out the third."
+  - q: "What budget do I need for a number of leads?"
+    a: "Multiply the number of leads you want by your cost per lead. For 60 leads at a CPA of 50, you need a budget of about 3,000. Enter the conversions and CPA in the calculator to see it for your numbers."
+  - q: "What is a good CPA for Google Ads?"
+    a: "A good CPA is one you can afford: lower than what a customer is worth after your costs. A lead worth a lot to a law firm can justify a far higher CPA than a lead for a low-priced service. Work it out from your margins, not an industry average."
+  - q: "Is CPA the same as cost per lead?"
+    a: "In lead generation they are usually the same thing. But a lead is not yet a customer. If only some leads become customers, also track the cost per customer, which is CPA divided by the share of leads that buy."
+  - q: "Does this CPA calculator save my numbers?"
+    a: "Yes, in this browser only, so they are still there when you return on the same device. Nothing is uploaded or sent anywhere, including to me. The Clear button removes them."
+---
+{% include "tool-solve.njk" %}
+
+<section class="wrap narrow pt0">
+  <div class="prose">
+    <h2>How the CPA calculator works</h2>
+    <p>Cost per acquisition is what you pay in ads for each conversion, such as a lead, booking or sale. The calculator uses <strong>CPA = cost ÷ conversions</strong> and solves it in any direction:</p>
+    <ul>
+      <li><strong>Cost and conversions:</strong> your CPA</li>
+      <li><strong>Budget and a target CPA:</strong> how many conversions to expect</li>
+      <li><strong>Conversions and a target CPA:</strong> the budget you need</li>
+    </ul>
+
+    <h2>A worked example</h2>
+    <p>A campaign spends 2,000 and brings 40 enquiries. 2,000 ÷ 40 = a CPA of 50. To get 60 enquiries a month at that CPA, plan a budget of about 3,000.</p>
+
+    <h2>What CPA can you afford?</h2>
+    <p>Start from what a customer is worth. If 1 in 4 leads becomes a customer and a customer brings 800 in profit, each lead is worth about 200, so a CPA of 50 is comfortable. The same CPA could lose money for a business with small orders. For trades and local services, the <a href="/tools/cost-per-booked-job-calculator/">cost per booked job calculator</a> takes this a step further.</p>
+
+    <h2>Make sure you are counting real conversions</h2>
+    <p>A low CPA means nothing if the conversions are page views, button clicks or duplicates. Check what your account counts, and send real outcomes back to Google Ads so bidding learns from them. <a href="/learn/google-ads-enhanced-conversions-for-leads-guide/">Enhanced conversions for leads</a> explains how.</p>
+
+    <h2>How to lower CPA</h2>
+    <ul>
+      <li><strong>Remove wasted spend</strong> on searches that never convert</li>
+      <li><strong>Improve conversion rate</strong> with better landing pages. The <a href="/tools/conversion-rate-calculator/">conversion rate calculator</a> shows how much it matters</li>
+      <li><strong>Bid towards a target CPA</strong> once tracking is reliable. <a href="/learn/which-google-ads-bid-strategy-should-you-use/">Which Google Ads bid strategy should you use?</a> compares the options</li>
+      <li><strong>Follow up leads fast,</strong> so paid enquiries become customers</li>
+    </ul>
+    <p>The full <a href="/tools/metrics-calculator/">metrics calculator</a> puts CPA alongside CTR, CPC, conversion rate and ROAS.</p>
+  </div>
+</section>

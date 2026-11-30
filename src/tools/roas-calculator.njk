@@ -1,0 +1,62 @@
+---
+layout: tool.njk
+tags: tools
+permalink: "/tools/roas-calculator/"
+crumb: "ROAS calculator"
+order: 14
+heading: "ROAS calculator"
+standfirst: "Work out return on ad spend from revenue and ad cost, or turn it around: see the revenue you need for a target ROAS, or how much you can spend."
+title: "ROAS Calculator: Return on Ad Spend | DigitalFadi"
+description: "Free ROAS calculator. Enter any two of revenue, ad spend and ROAS to get the third, with ROAS as a percentage and ad cost as a share of revenue."
+features: ["Calculates ROAS, revenue or ad spend from any two values", "Shows ROAS as a percentage, as Google Ads does", "Shows ad cost as a share of revenue", "Runs in the browser, nothing uploaded"]
+solve:
+  key: "roas"
+  k: 1
+  a: { id: "rev", label: "Revenue (conversion value)", kind: "money", ph: "4500" }
+  b: { id: "spend", label: "Ad spend", kind: "money", ph: "1000" }
+  r: { id: "roas", label: "ROAS", kind: "ratio", ph: "4.5" }
+  formula: "ROAS = revenue ÷ ad spend."
+  extras:
+    - { id: "roasPct", label: "ROAS as Google Ads shows it" }
+    - { id: "costShare", label: "Ad cost as a share of revenue" }
+faqs:
+  - q: "How do you calculate ROAS?"
+    a: "Divide the revenue from your ads by what the ads cost. If ads cost 1,000 and brought 4,500 in sales, ROAS is 4.5, which Google Ads shows as 450%. Enter any two of revenue, ad spend and ROAS in the calculator and it works out the third."
+  - q: "What is a good ROAS?"
+    a: "It depends on your margins. A ROAS that looks healthy can still lose money once product, delivery, fees and returns come out. The break-even ROAS calculator works out the minimum ROAS your margins need."
+  - q: "Why does Google Ads show ROAS as a percentage?"
+    a: "Google Ads writes target ROAS as a percentage, so a ROAS of 4 appears as 400%. The calculator shows both, so you can copy the percentage straight into a target ROAS bid strategy."
+  - q: "What is the difference between ROAS and ROI?"
+    a: "ROAS compares revenue with ad spend only. ROI compares profit with the total cost, including product costs, fees and management. ROAS is useful for running campaigns; ROI tells you whether the business made money."
+  - q: "Does this ROAS calculator save my numbers?"
+    a: "Yes, in this browser only, so they are still there when you return on the same device. Nothing is uploaded or sent anywhere, including to me. The Clear button removes them."
+---
+{% include "tool-solve.njk" %}
+
+<section class="wrap narrow pt0">
+  <div class="prose">
+    <h2>How the ROAS calculator works</h2>
+    <p>Return on ad spend measures how much revenue each unit of ad spend brings in. The calculator uses <strong>ROAS = revenue ÷ ad spend</strong> and solves it in any direction:</p>
+    <ul>
+      <li><strong>Revenue and ad spend:</strong> your ROAS</li>
+      <li><strong>Ad spend and a target ROAS:</strong> the revenue you need</li>
+      <li><strong>Revenue and a target ROAS:</strong> the most you can spend</li>
+    </ul>
+    <p>It also shows ROAS as a percentage, the way Google Ads writes target ROAS, and ad cost as a share of revenue, sometimes called the advertising cost of sale.</p>
+
+    <h2>A worked example</h2>
+    <p>Shopping ads cost 1,000 and bring 4,500 in tracked sales. 4,500 ÷ 1,000 = a ROAS of 4.5, or 450% in Google Ads. Ad cost is about 22% of revenue. If you need a ROAS of 5 and expect 6,000 in sales, you can spend up to 1,200.</p>
+
+    <h2>ROAS is revenue, not profit</h2>
+    <p>ROAS ignores product cost, delivery, payment fees and returns. A store with thin margins can lose money at a ROAS that looks excellent. Before setting a target, use the <a href="/tools/break-even-roas-calculator/">break-even ROAS calculator</a> to find the minimum your margins need. <a href="/learn/break-even-roas-google-ads/">Break-even ROAS explained</a> walks through the reasoning.</p>
+
+    <h2>How to improve ROAS</h2>
+    <ul>
+      <li><strong>Fix tracking first:</strong> make sure conversion values match real order values</li>
+      <li><strong>Move budget to profitable products</strong> and away from those that never sell. <a href="/learn/why-your-shopping-campaign-is-losing-money/">Why your Shopping campaign is losing money</a> covers the common leaks</li>
+      <li><strong>Improve the feed:</strong> titles, images and prices that match what people search for</li>
+      <li><strong>Exclude wasted searches</strong> with negative keywords</li>
+    </ul>
+    <p>The full <a href="/tools/metrics-calculator/">metrics calculator</a> also works out the maximum cost per click a target ROAS allows.</p>
+  </div>
+</section>

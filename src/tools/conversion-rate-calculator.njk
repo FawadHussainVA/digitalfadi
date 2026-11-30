@@ -1,0 +1,61 @@
+---
+layout: tool.njk
+tags: tools
+permalink: "/tools/conversion-rate-calculator/"
+crumb: "Conversion rate calculator"
+order: 13
+heading: "Conversion rate calculator"
+standfirst: "Work out your conversion rate from conversions and clicks, or turn it around: see how many conversions to expect, or how many clicks you need to hit a target."
+title: "Conversion Rate Calculator for Google Ads | DigitalFadi"
+description: "Free conversion rate calculator. Enter any two of conversions, clicks and conversion rate to get the third, and plan how many clicks a target needs."
+features: ["Calculates conversion rate, conversions or clicks from any two values", "Shows the share of clicks that do not convert", "Runs in the browser, nothing uploaded"]
+solve:
+  key: "cr"
+  k: 100
+  a: { id: "conv", label: "Conversions", kind: "count", ph: "52" }
+  b: { id: "clicks", label: "Clicks (or visitors)", kind: "count", ph: "1300" }
+  r: { id: "cr", label: "Conversion rate (%)", kind: "percent", ph: "4" }
+  formula: "Conversion rate = conversions ÷ clicks × 100."
+  extras:
+    - { id: "oneIn", label: "Converts" }
+    - { id: "notConverting", label: "Clicks that do not convert" }
+faqs:
+  - q: "How do you calculate conversion rate?"
+    a: "Divide conversions by clicks, or by visitors for a website, and multiply by 100. With 52 conversions from 1,300 clicks, the conversion rate is 4%. Enter any two of conversions, clicks and conversion rate in the calculator and it works out the third."
+  - q: "How many clicks do I need to get a target number of conversions?"
+    a: "Divide the conversions you want by your conversion rate and multiply by 100. To get 50 conversions at a 4% conversion rate, you need about 1,250 clicks. Enter the conversions and conversion rate in the calculator to see it for your numbers."
+  - q: "What is a good conversion rate for Google Ads?"
+    a: "It depends on the industry, the offer, the price and what you count as a conversion. A form fill converts far more often than a high-value sale. Compare your rate with your own history and track only conversions that represent real enquiries or sales."
+  - q: "Why does Google Ads show a different conversion rate?"
+    a: "Google Ads divides conversions by interactions, such as clicks, and may count several conversions per click depending on your settings. Website analytics often divide by sessions or users. The numbers differ because they measure different things."
+  - q: "Does this conversion rate calculator save my numbers?"
+    a: "Yes, in this browser only, so they are still there when you return on the same device. Nothing is uploaded or sent anywhere, including to me. The Clear button removes them."
+---
+{% include "tool-solve.njk" %}
+
+<section class="wrap narrow pt0">
+  <div class="prose">
+    <h2>How the conversion rate calculator works</h2>
+    <p>Conversion rate is the share of clicks or visitors that become an enquiry, booking or sale. The calculator uses <strong>conversion rate = conversions ÷ clicks × 100</strong> and solves it in any direction:</p>
+    <ul>
+      <li><strong>Conversions and clicks:</strong> your conversion rate</li>
+      <li><strong>Clicks and conversion rate:</strong> how many conversions to expect</li>
+      <li><strong>Conversions and conversion rate:</strong> how many clicks a target needs</li>
+    </ul>
+
+    <h2>A worked example</h2>
+    <p>A campaign gets 1,300 clicks and 52 enquiries. 52 ÷ 1,300 × 100 = a 4% conversion rate, so about 1 in 25 clicks becomes an enquiry and 96% do not. To reach 80 enquiries next month at the same rate, you need about 2,000 clicks.</p>
+
+    <h2>Make sure the conversions are real</h2>
+    <p>A conversion rate is only as good as what it counts. Page views, button clicks and duplicate tags make the rate look far better than reality, and mislead automated bidding. <a href="/learn/why-are-my-google-ads-not-converting/">Why are my Google Ads not converting?</a> covers the usual tracking problems.</p>
+
+    <h2>How to improve conversion rate</h2>
+    <ul>
+      <li><strong>Send people to the right page:</strong> a page about the service they searched for, not the homepage. <a href="/learn/dental-landing-pages/">Landing pages that turn clicks into bookings</a> shows what works</li>
+      <li><strong>Remove wasted clicks:</strong> block searches that never convert with negative keywords</li>
+      <li><strong>Make the next step easy:</strong> a clear form, a phone number and fast loading on phones</li>
+      <li><strong>Answer calls and enquiries quickly:</strong> slow follow-up loses conversions you already paid for</li>
+    </ul>
+    <p>To see what your conversion rate means for cost per lead, use the <a href="/tools/cpa-calculator/">CPA calculator</a> or the full <a href="/tools/metrics-calculator/">metrics calculator</a>.</p>
+  </div>
+</section>

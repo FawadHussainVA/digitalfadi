@@ -1,0 +1,60 @@
+---
+layout: tool.njk
+tags: tools
+permalink: "/tools/ctr-calculator/"
+crumb: "CTR calculator"
+order: 12
+heading: "CTR calculator"
+standfirst: "Work out your click-through rate from clicks and impressions, or turn it around: see how many clicks to expect from a number of impressions at a given CTR."
+title: "CTR Calculator: Click-Through Rate | DigitalFadi"
+description: "Free CTR calculator. Enter any two of clicks, impressions and click-through rate to get the third, and see how often your Google Ads get clicked."
+features: ["Calculates CTR, clicks or impressions from any two values", "Shows how often an ad is clicked", "Runs in the browser, nothing uploaded"]
+solve:
+  key: "ctr"
+  k: 100
+  a: { id: "clicks", label: "Clicks", kind: "count", ph: "1300" }
+  b: { id: "impr", label: "Impressions", kind: "count", ph: "42000" }
+  r: { id: "ctr", label: "Click-through rate (%)", kind: "percent", ph: "3.1" }
+  formula: "CTR = clicks ÷ impressions × 100."
+  extras:
+    - { id: "oneIn", label: "Ad clicked" }
+faqs:
+  - q: "How do you calculate CTR?"
+    a: "Divide clicks by impressions and multiply by 100. With 1,300 clicks from 42,000 impressions, CTR is about 3.1%. Enter any two of clicks, impressions and CTR in the calculator and it works out the third."
+  - q: "What is a good CTR for Google Ads?"
+    a: "It depends heavily on the industry, the network and whether the search is for your brand. Brand searches often have much higher click-through rates than generic ones, and Display is usually lower than Search. Compare a campaign with its own history and with similar campaigns in your account."
+  - q: "Is a higher CTR always better?"
+    a: "Not always. A higher CTR usually means the ad matches the search well, which helps ad quality. But clicks from people who were never going to buy cost money. Judge CTR together with conversion rate and cost per lead or sale."
+  - q: "Why is my Google Ads CTR low?"
+    a: "Common reasons are keywords that are too broad, ads that do not mention what people searched for, weak offers, low ad position and missing assets such as sitelinks. Check the search terms report first to see whether the right people are seeing the ad."
+  - q: "Does this CTR calculator save my numbers?"
+    a: "Yes, in this browser only, so they are still there when you return on the same device. Nothing is uploaded or sent anywhere, including to me. The Clear button removes them."
+---
+{% include "tool-solve.njk" %}
+
+<section class="wrap narrow pt0">
+  <div class="prose">
+    <h2>How the CTR calculator works</h2>
+    <p>Click-through rate is the share of people who click your ad after seeing it. The calculator uses <strong>CTR = clicks ÷ impressions × 100</strong> and solves it in any direction:</p>
+    <ul>
+      <li><strong>Clicks and impressions:</strong> your CTR</li>
+      <li><strong>Impressions and CTR:</strong> how many clicks to expect</li>
+      <li><strong>Clicks and CTR:</strong> how many impressions you need for a number of clicks</li>
+    </ul>
+
+    <h2>A worked example</h2>
+    <p>A Search campaign gets 1,300 clicks from 42,000 impressions. 1,300 ÷ 42,000 × 100 = a CTR of about 3.1%, so roughly 1 in 32 people who see the ad click it. If a new keyword is expected to bring 10,000 impressions at the same CTR, expect around 310 clicks.</p>
+
+    <h2>Why CTR matters</h2>
+    <p>CTR is one of the signals behind ad quality. Ads that people click more often tend to be judged more relevant, which helps their position and cost. <a href="/learn/what-is-quality-score-in-google-ads/">What is Quality Score in Google Ads</a> explains how quality is measured.</p>
+
+    <h2>How to improve CTR</h2>
+    <ul>
+      <li><strong>Match the search:</strong> use the words people searched for in your headlines. <a href="/learn/how-to-write-google-ads-headlines/">How to write Google Ads headlines</a> covers this</li>
+      <li><strong>Tighten keywords:</strong> remove searches that show your ad to the wrong people with <a href="/tools/negative-keyword-generator/">negative keywords</a></li>
+      <li><strong>Add assets:</strong> sitelinks, callouts and calls make the ad larger. See <a href="/learn/google-ads-sitelinks/">Google Ads sitelinks</a></li>
+      <li><strong>Give a reason to click:</strong> an offer, a guarantee or availability</li>
+    </ul>
+    <p>CTR explains why results moved; it is rarely the goal on its own. The <a href="/tools/metrics-calculator/">metrics calculator</a> puts CTR alongside CPC, conversion rate, CPA and ROAS.</p>
+  </div>
+</section>

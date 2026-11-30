@@ -1,0 +1,139 @@
+{#- Shared "enter any two, get the third" calculator.
+    Each tool page sets `solve` in its front matter:
+      key: storage key, k: constant in r = a / b * k,
+      a, b, r: { id, label, kind (money | count | percent | ratio), ph },
+      formula: text shown under the result, extras: optional list of named extra results. -#}
+{% include "tool-ui.njk" %}
+{%- set hasMoney = solve.a.kind == 'money' or solve.b.kind == 'money' or solve.r.kind == 'money' %}
+<section class="wrap tk">
+  <div class="split">
+    <div>
+      <div class="fcard">
+        <div class="fcard-head"><b>Your numbers</b><span>Fill in any two</span></div>
+        <div class="tk-body" id="sv" data-k="{{ solve.k }}" data-key="{{ solve.key }}" data-formula="{{ solve.formula }}">
+          {%- if hasMoney %}
+          <div class="field">
+            <label for="svCur">Currency</label>
+            <select id="svCur" class="tk-sel">
+              <option value="USD">US dollar ($)</option>
+              <option value="GBP">British pound (&pound;)</option>
+              <option value="EUR">Euro (&euro;)</option>
+              <option value="AUD">Australian dollar (A$)</option>
+              <option value="CAD">Canadian dollar (C$)</option>
+            </select>
+          </div>
+          {%- endif %}
+          {%- for f in [solve.a, solve.b, solve.r] %}
+          <div class="field sv-field">
+            <label for="sv_{{ f.id }}">{{ f.label }}</label>
+            <input id="sv_{{ f.id }}" data-role="{{ ['a','b','r'][loop.index0] }}" data-kind="{{ f.kind }}" type="number" min="0" step="any" inputmode="decimal" placeholder="{{ f.ph }}">
+          </div>
+          {%- endfor %}
+          <p class="tk-hint" id="svHint">Enter any two numbers and the third is worked out for you.</p>
+          <div class="tk-row">
+            <button type="button" class="btn ghost sm" id="svCopy">Copy result</button>
+            <button type="button" class="btn ghost sm" id="svClear">Clear</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="panel" aria-live="polite">
+        <h2 style="font-size:1.05rem;margin-bottom:12px">Result</h2>
+        <p class="tk-sub" id="svWhat" style="margin:0 0 2px;font-weight:600">&nbsp;</p>
+        <p class="tk-big" id="svOut">&ndash;</p>
+        <p class="tk-sub" id="svWhy">{{ solve.formula }}</p>
+        {%- if solve.extras %}
+        <dl style="margin-top:14px">
+          {%- for x in solve.extras %}
+          <dt>{{ x.label }}</dt><dd id="svX_{{ x.id }}">&ndash;</dd>
+          {%- endfor %}
+        </dl>
+        {%- endif %}
+      </div>
+    </div>
+  </div>
+</section>
+<style>
+  .sv-field input.sv-solved{background:var(--purple-l);border-color:var(--purple);font-weight:700}
+  [data-theme="dark"] .sv-field input.sv-solved{background:rgba(179,170,255,.14)}
+</style>
+<script>
+(function(){
+  'use strict';
+  var box = document.getElementById('sv'); if(!box) return;
+  var K = parseFloat(box.dataset.k) || 1, KEY = 'df_solve_' + box.dataset.key;
+  var cur = document.getElementById('svCur');
+  var F = {}; [].slice.call(box.querySelectorAll('input[data-role]')).forEach(function(el){ F[el.dataset.role] = el; });
+  var labels = {}; Object.keys(F).forEach(function(r){ labels[r] = box.querySelector('label[for="' + F[r].id + '"]').textContent; });
+  var typed = []; /* roles the person filled, most recent last */
+  function num(el){ var x = parseFloat(el.value); return isFinite(x) && x >= 0 ? x : null; }
+  function fmt(x, kind){
+    if (x === null || !isFinite(x)) return '\u2013';
+    if (kind === 'money'){
+      try { return new Intl.NumberFormat(undefined, {style:'currency', currency: cur ? cur.value : 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2}).format(x); }
+      catch(e){ return x.toFixed(2); }
+    }
+    if (kind === 'count') return Math.round(x).toLocaleString();
+    if (kind === 'percent') return x.toLocaleString(undefined, {maximumFractionDigits: 2}) + '%';
+    if (kind === 'ratio') return x.toLocaleString(undefined, {maximumFractionDigits: 2}) + ' (' + Math.round(x * 100) + '%)';
+    return x.toLocaleString(undefined, {maximumFractionDigits: 2});
+  }
+  function raw(x, kind){ return kind === 'count' ? String(Math.round(x)) : String(Math.round(x * 100) / 100); }
+  function extras(a, b, r){
+    var out = {
+      roasPct: r !== null ? Math.round(r * 100) + '%' : null,
+      costShare: r ? (100 / r).toLocaleString(undefined, {maximumFractionDigits: 1}) + '%' : null,
+      perUnit: r !== null ? (function(x){ try { return new Intl.NumberFormat(undefined, {style:'currency', currency: cur ? cur.value : 'USD', minimumFractionDigits: 2, maximumFractionDigits: x < 0.01 ? 5 : 2}).format(x); } catch(e){ return x.toFixed(5); } })(r / K) : null,
+      notConverting: r !== null ? (100 - r).toLocaleString(undefined, {maximumFractionDigits: 2}) + '%' : null,
+      oneIn: r ? 'about 1 in ' + Math.max(1, Math.round(100 / r)).toLocaleString() : null
+    };
+    Object.keys(out).forEach(function(id){ var el = document.getElementById('svX_' + id); if (el) el.textContent = out[id] || '\u2013'; });
+  }
+  function calc(){
+    Object.keys(F).forEach(function(r){ if (typed.indexOf(r) === -1 && F[r].classList.contains('sv-solved')){ F[r].value = ''; F[r].classList.remove('sv-solved'); } });
+    var given = typed.filter(function(r){ return num(F[r]) !== null; }).slice(-2);
+    var out = document.getElementById('svOut'), why = document.getElementById('svWhy'), hint = document.getElementById('svHint');
+    var what = document.getElementById('svWhat');
+    if (given.length < 2){ what.innerHTML = '&nbsp;'; out.textContent = '\u2013'; why.textContent = box.dataset.formula; extras(null, null, null); hint.textContent = 'Enter any two numbers and the third is worked out for you.'; save(); return; }
+    var miss = ['a','b','r'].filter(function(r){ return given.indexOf(r) === -1; })[0];
+    /* a third box the person typed earlier is overwritten by the answer */
+    typed = typed.filter(function(t){ return t !== miss; });
+    var a = num(F.a), b = num(F.b), r = num(F.r), x = null;
+    if (miss === 'r' && b) x = a / b * K;
+    if (miss === 'a') x = r * b / K;
+    if (miss === 'b' && r) x = a * K / r;
+    if (x === null || !isFinite(x)){ out.textContent = '\u2013'; hint.textContent = 'Check the numbers: one of them cannot be zero here.'; save(); return; }
+    F[miss].value = raw(x, F[miss].dataset.kind); F[miss].classList.add('sv-solved');
+    if (miss === 'a') a = x; if (miss === 'b') b = x; if (miss === 'r') r = x;
+    out.textContent = fmt(x, F[miss].dataset.kind); what.textContent = labels[miss];
+    hint.textContent = labels[miss] + ' worked out from the other two.';
+    why.textContent = box.dataset.formula;
+    extras(a, b, r); save();
+  }
+  Object.keys(F).forEach(function(role){
+    F[role].addEventListener('input', function(){
+      typed = typed.filter(function(t){ return t !== role; });
+      if (F[role].value !== '') typed.push(role);
+      F[role].classList.remove('sv-solved');
+      calc();
+    });
+  });
+  if (cur) cur.addEventListener('change', calc);
+  document.getElementById('svClear').addEventListener('click', function(){
+    Object.keys(F).forEach(function(r){ F[r].value = ''; F[r].classList.remove('sv-solved'); });
+    typed = []; try { localStorage.removeItem(KEY); } catch(e){} calc();
+  });
+  document.getElementById('svCopy').addEventListener('click', function(){
+    var b = this, lines = Object.keys(F).map(function(r){ return labels[r] + ': ' + (num(F[r]) === null ? '\u2013' : fmt(num(F[r]), F[r].dataset.kind)); });
+    if (!navigator.clipboard) return;
+    navigator.clipboard.writeText(lines.join('\n')).then(function(){ var o = b.textContent; b.textContent = 'Copied'; setTimeout(function(){ b.textContent = o; }, 1400); });
+  });
+  function save(){ try { var d = {typed: typed, cur: cur ? cur.value : ''}; typed.forEach(function(r){ d[r] = F[r].value; }); localStorage.setItem(KEY, JSON.stringify(d)); } catch(e){} }
+  try {
+    var d = JSON.parse(localStorage.getItem(KEY) || 'null');
+    if (d){ if (cur && d.cur) cur.value = d.cur; (d.typed || []).forEach(function(r){ if (F[r] && typeof d[r] === 'string'){ F[r].value = d[r]; typed.push(r); } }); }
+  } catch(e){}
+  calc();
+})();
+</script>

@@ -1,0 +1,60 @@
+---
+layout: tool.njk
+tags: tools
+permalink: "/tools/cpm-calculator/"
+crumb: "CPM calculator"
+order: 11
+heading: "CPM calculator"
+standfirst: "Work out cost per thousand impressions from your spend and impressions, or turn it around: enter a CPM and a budget to see how many impressions you can buy."
+title: "CPM Calculator: Cost per 1,000 Impressions | DigitalFadi"
+description: "Free CPM calculator. Enter any two of cost, impressions and CPM to get the third, and see how many impressions a budget buys on YouTube or Display."
+features: ["Calculates CPM, cost or impressions from any two values", "Cost per single impression", "Five currencies", "Runs in the browser, nothing uploaded"]
+solve:
+  key: "cpm"
+  k: 1000
+  a: { id: "cost", label: "Cost", kind: "money", ph: "500" }
+  b: { id: "impr", label: "Impressions", kind: "count", ph: "125000" }
+  r: { id: "cpm", label: "CPM (cost per 1,000 impressions)", kind: "money", ph: "4.00" }
+  formula: "CPM = cost ÷ impressions × 1,000."
+  extras:
+    - { id: "perUnit", label: "Cost per single impression" }
+faqs:
+  - q: "How do you calculate CPM?"
+    a: "Divide the cost by the number of impressions and multiply by 1,000. If you spent 500 and your ads were shown 125,000 times, your CPM is 4.00. Enter any two of cost, impressions and CPM in the calculator and it works out the third."
+  - q: "How many impressions will my budget buy?"
+    a: "Divide your budget by the CPM and multiply by 1,000. A budget of 500 at a CPM of 4.00 buys about 125,000 impressions. Enter the cost and CPM in the calculator to see it for your own numbers. Real CPMs move with audience, season and competition, so treat it as an estimate."
+  - q: "What is a good CPM for Google Ads?"
+    a: "There is no single good CPM. It depends on the audience, format, country, season and how competitive the placement is. A low CPM is only good if the people reached go on to visit, enquire or buy, so judge CPM alongside your cost per lead or sale."
+  - q: "What is the difference between CPM and CPC?"
+    a: "CPM is the cost of a thousand impressions, whether or not anyone clicks. CPC is the cost of one click. Search campaigns are usually judged on CPC, while YouTube, Display and Demand Gen campaigns are often compared on CPM."
+  - q: "Does this CPM calculator save my numbers?"
+    a: "Yes, in this browser only, so they are still there when you return on the same device. Nothing is uploaded or sent anywhere, including to me. The Clear button removes them."
+---
+{% include "tool-solve.njk" %}
+
+<section class="wrap narrow pt0">
+  <div class="prose">
+    <h2>How the CPM calculator works</h2>
+    <p>CPM stands for cost per mille, the cost of one thousand impressions. The calculator uses one formula, <strong>CPM = cost ÷ impressions × 1,000</strong>, and solves it in any direction. Fill in two boxes and it calculates the third:</p>
+    <ul>
+      <li><strong>Cost and impressions:</strong> your CPM, for example from a campaign report</li>
+      <li><strong>Cost and CPM:</strong> how many impressions a budget buys</li>
+      <li><strong>Impressions and CPM:</strong> what it costs to reach a set number of impressions</li>
+    </ul>
+
+    <h2>A worked example</h2>
+    <p>A YouTube campaign spends 500 and is shown 125,000 times. 500 ÷ 125,000 × 1,000 = a CPM of 4.00. If next month's budget is 800 at the same CPM, 800 ÷ 4.00 × 1,000 = about 200,000 impressions.</p>
+
+    <h2>Where CPM matters in Google Ads</h2>
+    <p>CPM is the main price signal for campaigns built for reach and awareness: YouTube video ads, Display ads and parts of Demand Gen. Some campaigns bid on CPM directly, such as target CPM for reach. Search campaigns are mostly bought per click, so CPM matters less there. <a href="/learn/youtube-ads-cost/">YouTube ads cost</a> explains how video pricing works, and <a href="/learn/demand-gen-campaigns/">Demand Gen campaigns</a> covers the visual placements.</p>
+
+    <h2>What pushes CPM up or down</h2>
+    <ul>
+      <li><strong>Audience:</strong> narrow, high-value audiences cost more to reach</li>
+      <li><strong>Season:</strong> CPMs often rise when many advertisers compete, such as before the holidays</li>
+      <li><strong>Format and placement:</strong> different formats and placements are priced differently</li>
+      <li><strong>Creative:</strong> ads people watch and engage with tend to do better in the auction</li>
+    </ul>
+    <p>A cheap CPM is not a win on its own. If those impressions never lead to visits, enquiries or sales, the cheap reach is wasted. For the full picture, the <a href="/tools/metrics-calculator/">metrics calculator</a> works out CTR, CPC, conversion rate, CPA and ROAS together.</p>
+  </div>
+</section>
