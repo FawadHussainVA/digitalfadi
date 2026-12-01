@@ -637,7 +637,7 @@ document.addEventListener('DOMContentLoaded', function(){
   function choose(v){
     var s = v === 'granted' ? 'granted' : 'denied';
     try { localStorage.setItem(KEY, s); localStorage.setItem(KEY + '_at', new Date().toISOString()); } catch(e) {}
-    gtag('consent', 'update', {ad_storage:s, ad_user_data:s, ad_personalization:s, analytics_storage:s});
+    gtag('consent', 'update', {analytics_storage:s});
     window.dataLayer.push({event: 'consent_choice', consent: s});
     box.hidden = true;
     document.documentElement.classList.remove('ck-show');

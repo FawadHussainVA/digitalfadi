@@ -21,8 +21,10 @@
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 (function(){
-  var DENY = {ad_storage:'denied', ad_user_data:'denied', ad_personalization:'denied', analytics_storage:'denied'};
-  var ALLOW = {ad_storage:'granted', ad_user_data:'granted', ad_personalization:'granted', analytics_storage:'granted'};
+  // The site banner controls analytics. Advertising consent is managed separately.
+  gtag('consent', 'default', {ad_storage:'denied', ad_user_data:'denied', ad_personalization:'denied'});
+  var DENY = {analytics_storage:'denied'};
+  var ALLOW = {analytics_storage:'granted'};
   var saved = null;
   try { saved = localStorage.getItem('df_consent'); } catch(e) {}
   if (saved === 'granted') { gtag('consent', 'default', ALLOW); }
@@ -48,6 +50,12 @@ function gtag(){dataLayer.push(arguments);}
   gtag('config', 'G-ZXEC90NP9G');
 </script>
 <!-- End Google tag -->
+{% if page.url == '/' %}
+<meta name="google-adsense-account" content="ca-{{ site.adsensePublisherId }}">
+{% endif %}
+{% if tags and 'posts' in tags %}
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-{{ site.adsensePublisherId }}" crossorigin="anonymous"></script>
+{% endif %}
 <title>{{ pageTitle or title }}</title>
 <meta name="description" content="{{ description }}">
 <link rel="canonical" href="{{ site.url }}{{ page.url }}">
