@@ -1,0 +1,18 @@
+---
+layout: "tool.njk"
+tags: "tools"
+permalink: "/tools/google-shopping-feed-checker/"
+crumb: "Google Shopping Feed Checker"
+order: 21
+heading: "Google Shopping Feed Checker"
+standfirst: "Find missing prices, duplicate product IDs, image link issues and opportunities to improve variant titles in your shopping feed."
+title: "Google Shopping Feed Checker | DigitalFadi"
+description: "Find missing prices, duplicate product IDs, image link issues and opportunities to improve variant titles in your shopping feed."
+reviewed: "2026-12-02"
+kind: "feed"
+instructions: "Use a Merchant Center RSS or Atom XML feed, or a CSV or tab-separated feed with an id or title column. Include price, image_link, brand, color and size when available. Each finding includes the source record and an action."
+sample: "id,title,price,image_link,brand,color,size\nSKU-101,Cotton T-shirt,24.00 USD,https://example.com/shirt.jpg,Atlas,Blue,M\nSKU-101,Atlas Blue Cotton T-shirt M,,,Atlas,Blue,M\nSKU-103,Atlas Green Hoodie L,49.00 USD,https://example.com/hoodie.jpg,Atlas,Green,L"
+helpHeading: "Fix feed errors before title suggestions"
+helpText: "Resolve missing product identifiers, prices and image URLs first. Title suggestions use the attributes supplied for that item. This file check cannot confirm image availability or Merchant Center approval."
+---
+{% include "report-tool.njk" %}

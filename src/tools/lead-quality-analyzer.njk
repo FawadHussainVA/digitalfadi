@@ -1,0 +1,18 @@
+---
+layout: "tool.njk"
+tags: "tools"
+permalink: "/tools/lead-quality-analyzer/"
+crumb: "Lead Quality Analyzer"
+order: 20
+heading: "Lead Quality Analyzer"
+standfirst: "Compare campaigns by cost per qualified lead and cost per booked job using spend and CRM outcomes."
+title: "Lead Quality Analyzer | DigitalFadi"
+description: "Compare campaigns by cost per qualified lead and cost per booked job using spend and CRM outcomes."
+reviewed: "2026-12-02"
+kind: "leads"
+instructions: "Use one currency and a consistent reporting period. Paste Campaign, Spend, Leads, Qualified leads and Booked jobs. Use 0 for a known zero. Jobs should come from the qualified leads counted here."
+sample: "Campaign,Spend,Leads,Qualified leads,Booked jobs\nHVAC emergency,1200,40,24,12\nGeneral repairs,900,60,15,5\nMaintenance,450,12,4,0"
+helpHeading: "Use a consistent lead cohort"
+helpText: "Match booked jobs to the leads that generated them. If sales take several weeks, give each campaign the same follow-up window before comparing costs."
+---
+{% include "report-tool.njk" %}

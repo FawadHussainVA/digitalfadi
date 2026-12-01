@@ -1,0 +1,18 @@
+---
+layout: "tool.njk"
+tags: "tools"
+permalink: "/tools/google-ads-account-structure-checker/"
+crumb: "Google Ads Account Structure Checker"
+order: 19
+heading: "Google Ads Account Structure Checker"
+standfirst: "Check an Editor export for duplicate keywords across ad groups, different landing pages and enabled groups without an active ad in the file."
+title: "Google Ads Account Structure Checker | DigitalFadi"
+description: "Check an Editor export for duplicate keywords across ad groups, different landing pages and enabled groups without an active ad in the file."
+reviewed: "2026-12-02"
+kind: "structure"
+instructions: "Export a full Search account or campaign from Google Ads Editor with English headers. Include campaign and ad group names, statuses, keywords, match types, final URLs and ad rows. Partial exports can omit active ads."
+sample: "Campaign,Campaign status,Ad group,Ad group status,Keyword,Criterion Type,Ad type,Status,Final URL\nSearch,Enabled,Repairs,Enabled,ac repair,Exact,,Enabled,https://example.com/repair\nSearch,Enabled,Repairs,Enabled,,,Responsive search ad,Enabled,https://example.com/service\nSearch,Enabled,Emergency,Enabled,ac repair,Exact,,Enabled,https://example.com/emergency\nSearch,Enabled,Emergency,Enabled,,,Responsive search ad,Paused,https://example.com/emergency"
+helpHeading: "Review the checklist"
+helpText: "Different destinations can be intentional. Compare the keyword intent and ad copy before changing URLs. Confirm the export includes all ads before acting on an apparently empty ad group."
+---
+{% include "report-tool.njk" %}

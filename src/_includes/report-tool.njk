@@ -1,0 +1,31 @@
+{% include "tool-ui.njk" %}
+<section class="wrap tk" id="report-tool" data-kind="{{ kind }}">
+  <div class="fcard">
+    <div class="fcard-head"><b>{% if kind == 'pacing' %}Monthly spend{% else %}Your report{% endif %}</b></div>
+    <form class="tk-body" id="report-form">
+    {% if kind == 'pacing' %}
+      <div class="frow"><div class="field"><label for="budget">Monthly budget</label><input id="budget" type="number" step="any" min="0.01" required></div>
+      <div class="field"><label for="spend">Spend through the selected day</label><input id="spend" type="number" step="any" min="0" required></div></div>
+      <div class="frow"><div class="field"><label for="as-of">Spend through (inclusive)</label><input id="as-of" type="date" required></div>
+      <div class="field"><label for="currency">Currency</label><select id="currency" class="tk-sel">{% for c in ['USD','GBP','EUR','PKR','AUD','CAD'] %}<option>{{ c }}</option>{% endfor %}</select></div></div>
+    {% else %}
+      <p class="tk-hint" id="format-guide">{{ instructions }} Use English number formatting.</p>
+      <div class="field"><label for="report-file">Open a CSV, TSV{% if kind == 'feed' %} or XML{% endif %} file</label><input id="report-file" type="file" accept=".csv,.tsv,.txt{% if kind == 'feed' %},.xml{% endif %}"></div>
+      <div class="field"><label for="report-input">{% if kind == 'feed' %}Or paste feed data{% else %}Or paste your report with column headers{% endif %}</label><textarea id="report-input" class="tk-area" aria-describedby="format-guide" required></textarea></div>
+      <template id="report-sample">{{ sample | escape }}</template>
+      {% if kind == 'location' %}<div class="field"><label for="minimum">Minimum clicks before comparing a location</label><input id="minimum" type="number" min="1" step="1" value="30" required></div>{% endif %}
+      {% if kind == 'leads' %}<div class="field"><label for="ranking">Rank campaigns by</label><select id="ranking" class="tk-sel"><option value="jobs">Cost per booked job</option><option value="qualified">Cost per qualified lead</option></select></div>{% endif %}
+    {% endif %}
+      <div class="tk-row"><button class="btn" type="submit">{% if kind == 'pacing' %}Calculate pacing{% else %}Analyze report{% endif %}</button>
+      <button class="btn ghost" type="button" id="sample">Try a sample</button><button class="btn ghost" type="reset">Clear</button></div>
+    </form>
+  </div>
+  <p id="report-status" class="tk-hint" role="status" aria-live="polite"></p>
+  <div class="panel" id="report-results" hidden>
+    <h2>Results</h2><p id="summary"></p>
+    <div class="tk-scroll" tabindex="0" aria-label="Result table"><table class="tk-table"><thead></thead><tbody></tbody></table></div>
+    <div class="tk-row"><button type="button" class="btn ghost sm" id="download">Download results (CSV)</button></div>
+  </div>
+</section>
+<section class="wrap narrow pt0"><h2>{{ helpHeading }}</h2><p>{{ helpText }}</p></section>
+<script type="module" src="{{ 'report-tools.js' | assetUrl }}"></script>
