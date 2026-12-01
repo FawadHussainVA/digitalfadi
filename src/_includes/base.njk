@@ -53,7 +53,7 @@ function gtag(){dataLayer.push(arguments);}
 {% if page.url == '/' %}
 <meta name="google-adsense-account" content="ca-{{ site.adsensePublisherId }}">
 {% endif %}
-{% if tags and 'posts' in tags %}
+{% if page.url == '/' or (tags and 'posts' in tags) %}
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-{{ site.adsensePublisherId }}" crossorigin="anonymous"></script>
 {% endif %}
 <title>{{ pageTitle or title }}</title>
