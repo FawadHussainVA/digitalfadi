@@ -58,7 +58,7 @@ Running an account properly means regular search term reviews, tests, budget cha
 
 [Run Google Ads yourself or hire help?](/learn/should-you-manage-google-ads-yourself/) helps you decide what kind of help fits.
 
-**Related reading:** [Google Ads recommendations: what to accept and skip](/learn/google-ads-recommendations-optimization-score/).
+**Related reading:** [Google Ads recommendations: what to accept and skip](/learn/google-ads-recommendations-optimization-score/) and [Hire a Google Ads expert as your consultant](/hire-google-ads-expert/).
 
 ## Frequently asked questions
 
