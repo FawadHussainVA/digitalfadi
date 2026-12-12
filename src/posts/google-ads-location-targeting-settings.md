@@ -87,7 +87,7 @@ Google works out location from signals such as device location, IP address and s
 
 For local businesses, the [local services page](/google-ads-for-local-services/) covers how I set up location targeting, call tracking and service areas together.
 
-**Related reading:** [Google Ads language setting removed: what to change](/learn/google-ads-language-setting-update/) and [HVAC seasonal budgets for Google Ads: plan for peak demand](/learn/hvac-seasonal-budgets-google-ads/).
+**Related reading:** [Google Ads language setting removed: what to change](/learn/google-ads-language-setting-update/) [HVAC seasonal budgets for Google Ads: plan for peak demand](/learn/hvac-seasonal-budgets-google-ads/), [Roof repair Google Ads: storm leads and what to skip](/learn/roof-repair-google-ads/) and [Real estate agent Google Ads: buyers, sellers and rules](/learn/real-estate-agent-google-ads/).
 
 ## Frequently asked questions
 
