@@ -70,6 +70,7 @@ ogtype: article
         <ol class="ab-toc-list"></ol>
       </details>
       <div class="prose">
+<figure class="ab-art"><img src="/assets/article-art/{{ page.fileSlug }}.svg" alt="Illustration for the article: {{ title | escape }}" width="1200" height="630" loading="lazy" decoding="async"></figure>
 {{ content | safe }}
       </div>
 
@@ -166,6 +167,9 @@ ogtype: article
   .ab-toc-list{list-style:none;margin:0;padding:0;counter-reset:t;max-height:46vh;overflow-y:auto}
   .ab-toc-list li{counter-increment:t}
   .ab-toc-list a{display:flex;gap:9px;padding:6px 8px;margin:0 -8px;border-radius:var(--r-sm);font-size:.86rem;font-weight:600;line-height:1.35;color:var(--slate)}
+  .ab-art{margin:0 0 28px}
+  [data-theme="dark"] .ab-art img{filter:brightness(.8) saturate(.9)}
+  .ab-art img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:var(--sh-sm);border:var(--bd)}
   .ab-toc-list a::before{content:counter(t);flex:none;font-size:.74rem;font-weight:800;color:var(--slate-l);min-width:14px;font-variant-numeric:tabular-nums;padding-top:1px}
   .ab-toc-list a:hover{background:var(--purple-xl);color:var(--ink)}
   .ab-toc-list a.on{background:var(--purple-l);color:var(--ink)}
