@@ -250,10 +250,10 @@ ogtype: article
 {#- Keep reading: same topic first (newest first), then the newest others, three in total -#}
 {%- set related = [] %}
 {%- for a in collections.posts | reverse %}
-  {%- if a.url != page.url and a.data.topic == topic and related.length < 3 %}{% set related = (related.push(a), related) %}{% endif %}
+  {%- if a.url != page.url and not (a.data.robots and 'noindex' in a.data.robots) and a.data.topic == topic and related.length < 3 %}{% set related = (related.push(a), related) %}{% endif %}
 {%- endfor %}
 {%- for a in collections.posts | reverse %}
-  {%- if a.url != page.url and not (a in related) and related.length < 3 %}{% set related = (related.push(a), related) %}{% endif %}
+  {%- if a.url != page.url and not (a in related) and not (a.data.robots and 'noindex' in a.data.robots) and related.length < 3 %}{% set related = (related.push(a), related) %}{% endif %}
 {%- endfor %}
 {%- if related.length %}
 <section class="wrap pt0 related-posts">

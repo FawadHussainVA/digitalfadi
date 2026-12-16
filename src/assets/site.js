@@ -71,15 +71,31 @@
 
 /* Mark the page as loaded so looping decoration can start */
 window.addEventListener('load', function(){ setTimeout(function(){ document.documentElement.classList.add('loaded'); }, 300); });
-/* Load Cloudflare Turnstile only where a form needs it */
+/* Load Cloudflare Turnstile only when someone starts using a form */
 document.addEventListener('DOMContentLoaded', function(){
-  if (!document.querySelector('.cf-turnstile')) return;
+  var widgets = document.querySelectorAll('.cf-turnstile');
+  if (!widgets.length) return;
   var serviceWidget = document.querySelector('.service-form .cf-turnstile');
   if (serviceWidget && serviceWidget.clientWidth < 300) serviceWidget.dataset.size = 'compact';
-  var t = document.createElement('script');
-  t.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js';
-  t.async = true; t.defer = true;
-  document.head.appendChild(t);
+  var loaded = false;
+  function loadTurnstile(){
+    if (loaded) return;
+    loaded = true;
+    var t = document.createElement('script');
+    t.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js';
+    t.async = true; t.defer = true;
+    document.head.appendChild(t);
+  }
+  var forms = [];
+  [].forEach.call(widgets, function(w){
+    var f = w.closest('form') || w.parentElement;
+    if (forms.indexOf(f) < 0) forms.push(f);
+  });
+  forms.forEach(function(f){
+    ['focusin', 'pointerdown', 'touchstart'].forEach(function(ev){
+      f.addEventListener(ev, loadTurnstile, {once: true, passive: true});
+    });
+  });
 });
 
 (function(){

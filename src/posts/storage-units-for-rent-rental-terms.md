@@ -3,6 +3,7 @@ title: "Storage units for rent: what to check in the terms"
 description: "Storage unit rental terms to check: month-to-month rules, notice periods, late fees, rate increases, access and what happens to belongings at the end."
 date: 2026-12-14
 topic: "Strategy"
+robots: "noindex, follow"
 permalink: /learn/storage-units-for-rent-rental-terms/
 order: 131
 ---

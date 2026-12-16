@@ -3,6 +3,7 @@ title: "Climate controlled storage: when it is worth paying for"
 description: "When climate controlled storage is worth it: sensitive items like wood, electronics and documents, the monthly premium, and when a standard unit is enough."
 date: 2026-12-14
 topic: "Strategy"
+robots: "noindex, follow"
 permalink: /learn/climate-controlled-storage-worth-it/
 order: 134
 ---

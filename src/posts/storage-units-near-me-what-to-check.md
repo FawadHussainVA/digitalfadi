@@ -3,6 +3,7 @@ title: "Storage units near me: what to check before you rent"
 description: "What to check before renting a storage unit near you: access hours, unit size, lease terms, rate rises after an intro period and how to compare facilities."
 date: 2026-12-14
 topic: "Strategy"
+robots: "noindex, follow"
 permalink: /learn/storage-units-near-me-what-to-check/
 order: 126
 ---

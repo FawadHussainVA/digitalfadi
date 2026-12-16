@@ -3,6 +3,7 @@ title: "Storage unit insurance: do you need it?"
 description: "Do you need storage unit insurance? What facility cover includes, what it may exclude, how to check your home or renters policy and what to ask."
 date: 2026-12-14
 topic: "Strategy"
+robots: "noindex, follow"
 permalink: /learn/storage-unit-insurance-do-you-need-it/
 order: 132
 ---

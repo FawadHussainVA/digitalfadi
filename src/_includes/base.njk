@@ -50,12 +50,6 @@ function gtag(){dataLayer.push(arguments);}
   gtag('config', 'G-ZXEC90NP9G');
 </script>
 <!-- End Google tag -->
-{% if page.url == '/' %}
-<meta name="google-adsense-account" content="ca-{{ site.adsensePublisherId }}">
-{% endif %}
-{% if page.url == '/' or (tags and 'posts' in tags) %}
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-{{ site.adsensePublisherId }}" crossorigin="anonymous"></script>
-{% endif %}
 <title>{{ pageTitle or title }}</title>
 <meta name="description" content="{{ description }}">
 <link rel="canonical" href="{{ site.url }}{{ page.url }}">

@@ -3,6 +3,7 @@ title: "Storage unit sizes: how to pick the right size"
 description: "How to choose a storage unit size: measure your items, leave room to move, match size to what you store, and avoid paying for space you do not need."
 date: 2026-12-14
 topic: "Strategy"
+robots: "noindex, follow"
 permalink: /learn/storage-unit-sizes-guide/
 order: 130
 ---
