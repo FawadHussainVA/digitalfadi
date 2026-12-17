@@ -56,6 +56,8 @@ The goal is profitable visibility, not winning every auction.
 
 **Related reading:** [Performance Max now filters brand searches: what to check](/learn/performance-max-brand-search-filtering/), [What is Quality Score in Google Ads and how to improve it](/learn/what-is-quality-score-in-google-ads/) and [Google Ads Keyword Planner: how to use it properly](/learn/google-ads-keyword-planner/).
 
+**See also:** [Google Ads Ad Rank: what decides your position](/learn/google-ads-ad-rank-explained/).
+
 ## Frequently asked questions
 
 ### What is Google Ads auction insights?

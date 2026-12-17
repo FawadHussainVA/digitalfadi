@@ -89,6 +89,8 @@ For local businesses, the [local services page](/google-ads-for-local-services/)
 
 **Related reading:** [Google Ads language setting removed: what to change](/learn/google-ads-language-setting-update/) [HVAC seasonal budgets for Google Ads: plan for peak demand](/learn/hvac-seasonal-budgets-google-ads/), [Roof repair Google Ads: storm leads and what to skip](/learn/roof-repair-google-ads/) and [Real estate agent Google Ads: buyers, sellers and rules](/learn/real-estate-agent-google-ads/).
 
+**See also:** [Google Ads ad schedule: when to run your ads](/learn/google-ads-ad-schedule-guide/) and [Google Ads device bid adjustments: mobile, desktop, tablet](/learn/google-ads-device-bid-adjustments/).
+
 ## Frequently asked questions
 
 ### What is the Presence versus Interest location setting?

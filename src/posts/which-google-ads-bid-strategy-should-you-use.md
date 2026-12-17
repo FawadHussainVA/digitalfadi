@@ -83,6 +83,8 @@ If you are not sure whether the account's conversions can be trusted, that is th
 
 **Related reading:** [Google Ads Promotion mode: how to use it for a short sale](/learn/google-ads-promotion-mode-explained/), [Performance Max vs Search campaigns: which should you run?](/learn/performance-max-vs-search-campaigns/) and [Google Ads match types explained: broad, phrase and exact](/learn/google-ads-keyword-match-types-explained/).
 
+**See also:** [Google Ads shared budgets: one budget for many campaigns](/learn/google-ads-shared-budgets/) and [Google Ads device bid adjustments: mobile, desktop, tablet](/learn/google-ads-device-bid-adjustments/).
+
 ## Frequently asked questions
 
 ### Which bid strategy suits a new account?

@@ -68,6 +68,8 @@ Demand Gen campaigns can bid for clicks, conversions, a target cost per action, 
 
 **Related reading:** [YouTube ads cost: how pricing works and what to budget](/learn/youtube-ads-cost/) and [Google Ads remarketing: how to win back visitors](/learn/google-ads-remarketing/).
 
+**See also:** [Google Ads placement exclusions: keep ads off wrong sites](/learn/google-ads-placement-exclusions/).
+
 ## Frequently asked questions
 
 ### What are Demand Gen campaigns?

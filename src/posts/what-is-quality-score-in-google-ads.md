@@ -79,6 +79,8 @@ Quality Score is a diagnosis, not a goal. Read the three components, fix the wea
 
 **Related reading:** [How does Google Ads work? The auction in plain English](/learn/how-does-google-ads-work/).
 
+**See also:** [Google Ads Ad Rank: what decides your position](/learn/google-ads-ad-rank-explained/).
+
 ## Frequently asked questions
 
 ### What is a good Quality Score?

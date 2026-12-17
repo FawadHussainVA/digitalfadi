@@ -86,6 +86,8 @@ There are sector guides for [HVAC companies](/google-ads-for-hvac-companies/), [
 
 **Related reading:** [Google Ads lead form assets: leads without a landing page](/learn/google-ads-lead-form-assets/).
 
+**See also:** [Google Ads call assets: phone numbers and call reporting](/learn/google-ads-call-assets-guide/).
+
 ## Frequently asked questions
 
 ### Why do Google Ads calls not turn into jobs?

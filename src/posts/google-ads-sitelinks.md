@@ -59,6 +59,8 @@ Sitelinks work alongside other assets, such as calls, callouts and images. [Resp
 
 **Related reading:** [Google Ads lead form assets: leads without a landing page](/learn/google-ads-lead-form-assets/), [What is Quality Score in Google Ads and how to improve it](/learn/what-is-quality-score-in-google-ads/) and [Google Ads recommendations: what to accept and skip](/learn/google-ads-recommendations-optimization-score/).
 
+**See also:** [Google Ads callouts: what to write and where they show](/learn/google-ads-callouts-guide/).
+
 ## Frequently asked questions
 
 ### What are Google Ads sitelinks?

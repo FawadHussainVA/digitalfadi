@@ -42,6 +42,8 @@ You can also work through your own margin with the [free Google Ads tools](/tool
 
 **Related reading:** [Why your Google Shopping campaign is losing money](/learn/why-your-shopping-campaign-is-losing-money/), [Google Shopping feed optimisation: a practical checklist](/learn/google-shopping-feed-optimisation/) and [How to write product titles for Google Shopping](/learn/how-to-write-product-titles-for-google-shopping/).
 
+**See also:** [Google Ads for SaaS: trial signups vs paying customers](/learn/google-ads-for-saas/).
+
 ## Frequently asked questions
 
 ### What is break-even ROAS?

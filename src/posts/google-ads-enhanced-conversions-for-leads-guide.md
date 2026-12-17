@@ -133,6 +133,8 @@ For broader campaign decisions, see [how to choose a Google Ads bidding strategy
 
 **Related reading:** [Google tag gateway: what it is and should you use it?](/learn/google-tag-gateway-explained/) and [Google Ads lead form assets: leads without a landing page](/learn/google-ads-lead-form-assets/).
 
+**See also:** [Google Ads for SaaS: trial signups vs paying customers](/learn/google-ads-for-saas/) and [Google Ads for moving companies: quotes that turn into jobs](/learn/google-ads-for-moving-companies/).
+
 ## Frequently asked questions
 
 ### Are enhanced conversions for leads the same as regular conversion tracking?

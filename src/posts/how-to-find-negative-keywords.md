@@ -80,6 +80,8 @@ Weekly while a campaign is new, because the first weeks surface the most waste. 
 
 **Related reading:** [HVAC negative keywords: stop paying for the wrong searches](/learn/hvac-negative-keywords/), [Negative keywords for dental practices: a starter list](/learn/dental-negative-keywords/), [Google Ads Keyword Planner: how to use it properly](/learn/google-ads-keyword-planner/), [Pest control Google Ads: seasonal demand and wasted clicks](/learn/pest-control-google-ads/) and [SEM specialist for Google Search campaigns](/sem-specialist/).
 
+**See also:** [Google Ads search partners: should you turn them on?](/learn/google-ads-search-partners/).
+
 ## Frequently asked questions
 
 ### How often should I review negative keywords?

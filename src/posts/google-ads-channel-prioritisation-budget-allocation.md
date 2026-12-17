@@ -90,6 +90,8 @@ If you are not sure how much of your Search budget currently goes to Display or 
 
 **Related reading:** [Google Ads Editor 2.14: the new defaults to check](/learn/google-ads-editor-2-14/) and [Demand Gen campaigns: what they are and when to use them](/learn/demand-gen-campaigns/).
 
+**See also:** [Google Ads search partners: should you turn them on?](/learn/google-ads-search-partners/) and [Google Ads shared budgets: one budget for many campaigns](/learn/google-ads-shared-budgets/).
+
 ## Frequently asked questions
 
 ### What does channel prioritisation control?

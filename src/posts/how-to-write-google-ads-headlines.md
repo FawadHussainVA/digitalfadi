@@ -78,6 +78,8 @@ Good headlines also depend on the search behind them. If ads are showing for the
 
 **Related reading:** [Responsive search ads: how they work and how to set them up](/learn/responsive-search-ads/) and [Google Ads sitelinks: how to set them up and what to link](/learn/google-ads-sitelinks/).
 
+**See also:** [Google Ads callouts: what to write and where they show](/learn/google-ads-callouts-guide/).
+
 ## Frequently asked questions
 
 ### How many headlines should a responsive search ad have?
